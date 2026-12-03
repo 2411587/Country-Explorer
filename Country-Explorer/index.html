@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Country Explorer</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Name: Tareq Hasan | ID: 2411587 -->
+    <header>
+        <h2>Country Explorer</h2>
+        <nav>
+            <a href="#">Home</a>
+            <a href="#searchSection">Search Country</a>
+            <a href="#about">About</a>
+        </nav>
+    </header>
+    <main>
+        <section class="hero">
+            <h1>Explore the World</h1>
+            <p>Discover countries, cultures and current weather information.</p>
+            <p>Search for any country to learn more about it.</p>
+        </section>
+        <section id="searchSection">
+            <h2>Find Your Country</h2>
+            <input type="text" id="countryName" placeholder="Enter country name" aria-label="Country name">
+            <button onclick="searchCountry()">Search</button>
+        </section>
+        <div id="showCountries"></div>
+        <section id="about">
+            <h2>About Country Explorer</h2>
+            <p>Country Explorer provides country information and current weather details in one place using public APIs.</p>
+        </section>
+    </main>
+    <footer>
+        <p>© 2026 Country Explorer | All Rights Reserved</p>
+        <p>Country data: <a href="https://restcountries.com/">REST Countries v5</a> | Weather: <a href="https://open-meteo.com/">Open-Meteo</a></p>
+    </footer>
+    <script src="script.js"></script>
+</body>
+</html>

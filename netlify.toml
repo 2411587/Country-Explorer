@@ -1,0 +1,3 @@
+[build]
+  publish = "Country-Explorer"
+  functions = "netlify/functions"
